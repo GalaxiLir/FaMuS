@@ -4,6 +4,8 @@ Développer un cadre statistique pour la décomposition et la modélisation de s
 
 Dans un premier temps les algorithmes seront limités aux données pouvant se mettre sous forme matricielle (dimension 2) des develloppement à venir sont prévus pour pouvoir gérer des dimensions supérieures (tenseurs d'ordre 3 ou plus)
 
+Un approche gagnante au niveau des application a été de choisir une direction privilégiée par exemple en commençant la décomposition par une fonction de référence d'une des deux variables puis de compléter les composante séparabel c'est en ce sens que l'algorithme d'estimation des fonction diffère principalement d'une SVD fonctionnelle
+
 ## Cas de dimension 2 et point de départ
 
 ### Le cas de dimension 2 pour des données Gaussiennes
